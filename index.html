@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="lTUOfgDVjjQLxHC25OEGqY7ZBJ6NiNsSM-q_kviMP6E" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore the Wawa menu with prices and calories for 2026, including breakfast, hoagies, cheesesteaks, coffee, drinks, soups, pizza and helpful ordering tips.">
+<title>Wawa Menu With Prices & Calories 2026 – Full Breakdown by Category</title>
+
+<style>
+:root{
+  --wawa-red:#a90f12;
+  --wawa-red-dark:#8e0c0f;
+  --navy:#102744;
+  --text:#173252;
+  --muted:#536a82;
+  --bg:#f5f8fb;
+  --white:#ffffff;
+  --border:#d8e0e8;
+  --pill:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.72;
+}
+a{color:inherit;text-decoration:none}
+
+/* Header closely follows the supplied screenshot */
+.site-header{
+  height:78px;
+  background:var(--wawa-red);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 5.5%;
+  color:#fff;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#fff;
+  font-weight:800;
+  font-size:17px;
+  letter-spacing:.2px;
+}
+.logo-mark{
+  position:relative;
+  width:38px;
+  height:32px;
+}
+.logo-mark:before{
+  content:"";
+  position:absolute;
+  width:28px;
+  height:17px;
+  background:#fff;
+  border-radius:65% 45% 55% 50%;
+  left:3px;
+  top:9px;
+  transform:rotate(-9deg);
+}
+.logo-mark:after{
+  content:"";
+  position:absolute;
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:#fff;
+  left:27px;
+  top:5px;
+  box-shadow:-11px 18px 0 -2px var(--wawa-red);
+}
+.logo-text{
+  font-size:18px;
+  font-weight:900;
+  letter-spacing:-.5px;
+}
+.nav{
+  display:flex;
+  align-items:center;
+  gap:26px;
+  height:100%;
+}
+.nav a{
+  color:#fff;
+  font-weight:700;
+  font-size:16px;
+  height:100%;
+  display:flex;
+  align-items:center;
+  position:relative;
+}
+.nav a.active:after{
+  content:"";
+  position:absolute;
+  height:2px;
+  left:0;
+  right:0;
+  bottom:17px;
+  background:#fff;
+}
+.dropdown:after{
+  content:"⌄";
+  margin-left:7px;
+  font-size:14px;
+}
+
+/* Hero */
+.hero{
+  background:#fff;
+  padding:78px 20px 72px;
+  text-align:center;
+}
+.hero h1{
+  max-width:1100px;
+  margin:0 auto;
+  color:#102744;
+  font-size:34px;
+  line-height:1.25;
+  font-weight:800;
+}
+.hero-sub{
+  max-width:880px;
+  margin:20px auto 0;
+  color:#587089;
+  font-size:17px;
+}
+
+/* Main content */
+.main-wrap{
+  background:var(--bg);
+  padding:58px 0 75px;
+}
+.container{
+  width:min(1260px,92%);
+  margin:auto;
+}
+.article-card{
+  background:#fff;
+  border:1px solid #edf1f5;
+  border-radius:4px;
+  padding:34px 32px 50px;
+  box-shadow:0 4px 18px rgba(20,48,75,.04);
+}
+.intro{
+  font-size:17px;
+  color:#294866;
+  margin:0 0 25px;
+}
+.intro strong{color:#142f4b}
+
+/* Category pills like the supplied screenshot */
+.category-nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:20px 0 38px;
+}
+.category-nav a{
+  border:1px solid #1b1b1b;
+  border-radius:24px;
+  padding:7px 18px;
+  color:#173252;
+  background:#fff;
+  font-size:15px;
+  transition:.2s ease;
+}
+.category-nav a:hover{
+  background:var(--wawa-red);
+  color:#fff;
+  border-color:var(--wawa-red);
+}
+
+/* Article typography */
+.article h2{
+  color:#102744;
+  font-size:28px;
+  line-height:1.3;
+  margin:46px 0 14px;
+  scroll-margin-top:95px;
+}
+.article h2:first-of-type{margin-top:10px}
+.article h3{
+  color:#17385b;
+  font-size:21px;
+  margin:28px 0 10px;
+  scroll-margin-top:95px;
+}
+.article p{
+  font-size:16px;
+  color:#334e68;
+  margin:0 0 18px;
+}
+.article ul{
+  margin:10px 0 25px;
+  padding-left:25px;
+}
+.article li{
+  color:#334e68;
+  margin:8px 0;
+}
+.price{
+  font-weight:700;
+  color:#17385b;
+}
+
+/* Quick note */
+.note{
+  background:#fff8e8;
+  border-left:4px solid #d49a19;
+  padding:17px 20px;
+  margin:20px 0 30px;
+  color:#4f4a3a;
+  border-radius:4px;
+}
+.note strong{color:#473b22}
+
+/* Table */
+.menu-table-wrap{
+  overflow-x:auto;
+  margin:18px 0 28px;
+}
+.menu-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:600px;
+}
+.menu-table th{
+  background:var(--wawa-red);
+  color:#fff;
+  text-align:left;
+  padding:12px 14px;
+  font-size:15px;
+}
+.menu-table td{
+  border:1px solid var(--border);
+  padding:11px 14px;
+  color:#334e68;
+  font-size:15px;
+}
+.menu-table tr:nth-child(even) td{background:#f8fafc}
+
+/* TOC */
+.layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 255px;
+  gap:28px;
+}
+.toc{
+  position:sticky;
+  top:96px;
+  height:max-content;
+  background:#fff;
+  border:1px solid #e1e7ed;
+  border-radius:7px;
+  padding:20px;
+  box-shadow:0 5px 18px rgba(16,39,68,.06);
+}
+.toc h3{
+  margin:0 0 12px;
+  color:#102744;
+  font-size:19px;
+}
+.toc a{
+  display:block;
+  color:#49647e;
+  font-size:14px;
+  padding:7px 0;
+  border-bottom:1px solid #edf1f4;
+}
+.toc a:hover{color:var(--wawa-red)}
+
+/* Footer */
+.site-footer{
+  background:var(--wawa-red);
+  color:#fff;
+  padding:42px 5.5% 24px;
+}
+.footer-inner{
+  width:min(1260px,100%);
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  gap:35px;
+  flex-wrap:wrap;
+}
+.footer-brand{
+  font-size:23px;
+  font-weight:800;
+  margin-bottom:8px;
+}
+.footer-copy{
+  max-width:600px;
+  color:#ffeaea;
+  font-size:14px;
+  margin:0;
+}
+.footer-links{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+  flex-wrap:wrap;
+}
+.footer-links a{
+  color:#fff;
+  font-weight:700;
+  font-size:14px;
+}
+.copyright{
+  width:min(1260px,100%);
+  margin:30px auto 0;
+  padding-top:18px;
+  border-top:1px solid rgba(255,255,255,.25);
+  text-align:center;
+  color:#ffdcdc;
+  font-size:13px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .site-header{height:auto;min-height:78px;padding:15px 5%;gap:15px;flex-wrap:wrap}
+  .nav{height:42px;width:100%;gap:20px;overflow-x:auto}
+  .nav a{white-space:nowrap;font-size:14px}
+  .nav a.active:after{bottom:3px}
+  .hero{padding:55px 18px}
+  .hero h1{font-size:29px}
+  .layout{grid-template-columns:1fr}
+  .toc{position:static;order:-1}
+}
+@media(max-width:600px){
+  .hero h1{font-size:25px}
+  .hero-sub{font-size:15px}
+  .main-wrap{padding:30px 0 45px}
+  .article-card{padding:23px 18px 35px}
+  .article h2{font-size:24px}
+  .article h3{font-size:20px}
+  .article p,.intro{font-size:15px}
+  .category-nav a{font-size:14px;padding:6px 13px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Wawa Menu Home">
+    <span class="logo-mark" aria-hidden="true"></span>
+    <span class="logo-text">WAWA</span>
+  </a>
+
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html" class="active">Home</a>
+    <a href="wawa-menu.html" class="dropdown">Wawa Menu</a>
+    <a href="about.html">About Us</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Wawa Menu With Prices &amp; Calories 2026 – Full Breakdown by Category</h1>
+  
+</section>
+
+<main class="main-wrap">
+<div class="container">
+
+  <div class="layout">
+    <article class="article-card article">
+
+      <p class="intro">
+        If you’ve ever walked into a Wawa without knowing what to order, this guide can help. We’ve organized popular categories from breakfast and hoagies to coffee, drinks, soups, pizza, and more. The goal is to make it easier to compare choices, prices, and calories before placing your order <a href="https://Wawainsider.com/" style="color: blue;">https://Wawainsider.com/</a>.
+      </p>
+
+      <div class="category-nav" aria-label="Article categories">
+        <a href="#breakfast">Breakfast</a>
+        <a href="#hoagies">Hoagies</a>
+        <a href="#cheesesteaks">Cheesesteaks</a>
+        <a href="#panini">Panini</a>
+        <a href="#coffee">Coffee</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#bowls">Bowls &amp; Soups</a>
+        <a href="#pizza">Pizza</a>
+        <a href="#low-cal">Low Cal Options</a>
+        <a href="#final">FAQs &amp; Tips</a>
+      </div>
+
+      <div class="note">
+        <strong>Quick note:</strong> Wawa prices can differ by location, taxes, promotions, and availability. Calorie values can also change with serving size and customization. Use your local Wawa menu or app for the most current information.
+      </div>
+
+      <h2 id="why">Why Wawa Is Popular With Customers</h2>
+      <p>Wawa has become a familiar name across the East Coast because it combines convenience with a broad made-to-order food selection. Rather than relying only on packaged convenience-store products, customers can customize sandwiches, choose toppings, select drinks, and build a meal around their preferences.
+   .</p>
+      <p>The menu also fits different routines. Someone heading to work early in the morning can grab a Sizzli and coffee, while a customer looking for lunch can choose a hoagie, cheesesteak, panini, bowl, or soup. There are also smaller items for people who only want a snack.</p>
+      <p>Price variety is another reason Wawa appeals to customers. Basic coffee and smaller breakfast items can be inexpensive, while larger sandwiches and specialty beverages sit at a higher price point.</p>
+
+      <h2 id="breakfast">Wawa Breakfast Menu</h2>
+      <p>Breakfast is one of the convenient choices at Wawa, with sandwiches, burritos, wraps, oatmeal, bagels, and other quick options available during breakfast hours.</p>
+
+      <h3>Popular Breakfast Choices</h3>
+      <div class="menu-table-wrap">
+        <table class="menu-table">
+          <thead><tr><th>Item</th><th>Estimated Price</th></tr></thead>
+          <tbody>
+            <tr><td>Sausage, Egg &amp; Cheese Sizzli</td><td>$4.29</td></tr>
+            <tr><td>Bacon, Egg &amp; Cheese Sizzli</td><td>$4.29</td></tr>
+            <tr><td>Ham, Egg &amp; Cheese Sizzli</td><td>$4.29</td></tr>
+            <tr><td>Egg White Sizzli</td><td>$4.49</td></tr>
+            <tr><td>Sausage Breakfast Burrito</td><td>$4.49</td></tr>
+            <tr><td>Egg White Veggie Wrap</td><td>$4.29</td></tr>
+            <tr><td>Breakfast Bowl</td><td>$4.29</td></tr>
+            <tr><td>Avocado Toast</td><td>$3.99</td></tr>
+            <tr><td>Plain Oatmeal</td><td>$2.49</td></tr>
+            <tr><td>Hash Brown</td><td>$1.49</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Calories can vary considerably between breakfast choices. Egg-white options may be lighter than sandwiches containing extra meat and cheese. If you want a complete breakfast without spending too much, combining a sandwich with coffee and a small side can be a practical choice.</p>
+
+      <h2 id="hoagies">Wawa Hoagies Menu</h2>
+      <p>Hoagies are one of the most recognizable parts of the Wawa menu. Customers can choose different meats, cheeses, toppings, sauces, and bread options to create a sandwich that matches their preferences.</p>
+      <h3>Cold Hoagies</h3>
+      <p>Popular Shorti-sized choices include Italian, turkey, ham, tuna, roast beef, chicken salad, and veggie hoagies. Prices generally sit around the $6 range, although the final amount can vary by store and selection.</p>
+      <p>A Classic-sized hoagie is larger and usually costs around $8 to $9. Depending on the ingredients, calorie totals can range from lighter vegetable-based choices to considerably higher counts for meat-and-cheese combinations.</p>
+
+      <h2 id="cheesesteaks">Wawa Cheesesteaks and Hot Hoagies</h2>
+      <p>For a warm and filling meal, Wawa offers several hot sandwich choices. Cheesesteaks are especially popular with customers who enjoy seasoned meat, melted cheese, and customizable toppings.</p>
+      <p>A chicken cheesesteak may cost around <span class="price">$7.79</span>, while a classic Philly cheesesteak can be closer to <span class="price">$9.29</span>. Other warm selections can include meatball and buffalo chicken hoagies.</p>
+      <p>The calorie count depends on the sandwich, cheese, sauces, toppings, and serving size. If nutrition is important to you, checking the current nutrition information before adding extras can make your order easier to manage.</p>
+
+      <h2 id="panini">Wawa Paninis and Ciabattas</h2>
+      <p>Paninis and ciabatta sandwiches provide an alternative to traditional hoagies. They can be a good choice when you want something warm but prefer a different bread style and sandwich format.</p>
+      <p>Popular combinations may include chicken bacon ranch, turkey and Swiss, Caprese, and grilled chicken. Prices generally sit around $7, while calories often fall somewhere in the 450–600 range depending on the recipe and customization.</p>
+
+      <h2 id="coffee">Wawa Coffee Menu</h2>
+      <p>Coffee is one of the more affordable parts of the Wawa menu. Customers can choose simple self-serve coffee or specialty beverages such as espresso, cappuccino, lattes, and seasonal drinks.</p>
+
+      <h3>Popular Coffee Options</h3>
+      <div class="menu-table-wrap">
+        <table class="menu-table">
+          <thead><tr><th>Coffee Item</th><th>Estimated Price</th></tr></thead>
+          <tbody>
+            <tr><td>Self-Serve Hot Coffee</td><td>From $1.99</td></tr>
+            <tr><td>Espresso</td><td>About $2.49</td></tr>
+            <tr><td>Cappuccino</td><td>About $3.49</td></tr>
+            <tr><td>Latte</td><td>About $3.79</td></tr>
+            <tr><td>Caramel Latte</td><td>About $3.99</td></tr>
+            <tr><td>Seasonal Pumpkin Spice Latte</td><td>About $4.29</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Plain black coffee is naturally low in calories, while flavored lattes can contain more calories because of milk, syrups, and sweeteners. If you want to keep a drink lighter, comparing the available options before ordering is a simple approach.</p>
+
+      <h2 id="drinks">Wawa Iced Coffee, Cold Brew and Other Drinks</h2>
+      <p>Cold coffee is a popular alternative, especially during warmer weather. Wawa offers iced coffee, cold brew, iced lattes, smoothies, milkshakes, lemonades, iced tea, and other beverages.</p>
+      <p>A 16-ounce iced coffee may cost around $2.99, while an original cold brew can be around $3.49. Specialty iced lattes generally cost more and may contain more calories than plain coffee.</p>
+      <p>For something fruity, smoothie choices can include strawberry banana, mango pineapple, mixed berry, and peach. These often cost around $4.29. Milkshakes are much richer, with some flavors reaching several hundred calories more than a standard smoothie.</p>
+
+      <h2 id="bowls">Wawa Bowls, Soups and Sides</h2>
+      <p>Customers who want something different from a sandwich can explore bowls, soups, and sides. Depending on the current menu, choices may include mac and cheese, chicken pot pie bowls, rice bowls, chicken noodle soup, broccoli cheddar soup, tomato basil bisque, and seasonal selections.</p>
+      <p>Many bowls and soups fall within an estimated $3–$6 range. Sides such as fries, garlic knots, mac and cheese, and dipping sauces can be added when you want a larger meal.</p>
+
+      <h2 id="pizza">Wawa Pizza Menu</h2>
+      <p>Pizza gives customers another convenient option when they want a quick snack or simple meal. Depending on the store and current availability, you may find cheese, pepperoni, and specialty slices.</p>
+      <p>A cheese slice may be around <span class="price">$2.99</span>, while pepperoni can cost slightly more. Specialty toppings can increase the price. Availability and serving options can vary between locations, so checking the local menu is recommended.</p>
+
+      <h2 id="low-cal">How to Choose Lower-Calorie Wawa Options</h2>
+      <p>If you are paying attention to calories, you do not necessarily have to avoid eating at Wawa. A useful starting point is to compare nutrition information before ordering and think about the complete meal rather than one item alone.</p>
+      <p>Smaller sandwiches, egg-white breakfast items, vegetable-focused choices, plain coffee, lighter soups, and reasonable portions can help keep the overall meal more moderate. Sauces, cheese, sweetened drinks, and large desserts can increase calories quickly.</p>
+      <p>Another simple strategy is to choose the main item first and add a side only if you are still hungry. This can also help keep the total price under control.</p>
+
+      <h2 id="prices">Wawa Prices Can Vary by Location</h2>
+      <p>Wawa prices are not necessarily identical at every store. Regional pricing, taxes, promotions, local operating costs, seasonal products, and availability can all affect the final amount shown at checkout.</p>
+      <p>For the most accurate price, check the menu displayed by your nearest location or use the official Wawa ordering experience before placing an order. An item may have a slightly different price in one area compared with another.</p>
+
+      <h2 id="final">Final Thoughts</h2>
+      <p>The <strong>Wawa menu with prices and calories 2026</strong> offers a wide selection for breakfast, lunch, dinner, snacks, and drinks. Whether you prefer a classic hoagie, Philly cheesesteak, breakfast Sizzli, coffee, smoothie, soup, or pizza, there are plenty of choices to explore.</p>
+      <p>The right choice depends on your budget, appetite, and nutrition goals. Comparing prices and calorie information before ordering can make it easier to select a meal that fits your needs.</p>
+      <p>Because menu prices, promotions, seasonal products, and availability can change, always verify the latest information through your local Wawa before making a final decision.</p>
+
+    </article>
+
+    <aside class="toc">
+      <h3>On This Page</h3>
+      <a href="#why">Why Wawa Is Popular</a>
+      <a href="#breakfast">Breakfast Menu</a>
+      <a href="#hoagies">Hoagies</a>
+      <a href="#cheesesteaks">Cheesesteaks</a>
+      <a href="#panini">Paninis &amp; Ciabattas</a>
+      <a href="#coffee">Coffee Menu</a>
+      <a href="#drinks">Drinks</a>
+      <a href="#bowls">Bowls &amp; Soups</a>
+      <a href="#pizza">Pizza</a>
+      <a href="#low-cal">Lower-Calorie Options</a>
+      <a href="#prices">Price Variations</a>
+      <a href="#final">Final Thoughts</a>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Wawa Menu</div>
+      <p class="footer-copy">Helpful guides covering Wawa menu categories, estimated prices, calories, popular food choices, drinks, and ordering tips.</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="wawa-menu.html">Wawa Menu</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Wawa Menu Guide. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
